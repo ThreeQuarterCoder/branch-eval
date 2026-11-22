@@ -1,0 +1,7 @@
+# All four wheels are installed by run.sh from vendor/.
+# No external runtime dependencies beyond the Python standard library.
+# See README.md.
+swarm-comms==0.1.0
+swarm-forge==0.1.0
+swarm-sentinel==0.1.0
+swarm-atlas==0.1.0
