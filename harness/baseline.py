@@ -1,18 +1,56 @@
-"""Single-call baseline. Assumption: OpenRouterClient.chat accepts a messages list
-plus `temperature` and `max_tokens` and returns an object exposing content,
-tokens_in, tokens_out, cost_usd, and latency_ms."""
+"""Single-call baseline. Assumption: OpenRouterClient.chat accepts a messages
+list with `temperature` and `max_tokens`; the prompt below is tuned for small
+instruction-following models (Qwen-class) on SQLite text-to-SQL."""
 from __future__ import annotations
 from swarm_forge import OpenRouterClient
 from harness import sql_utils
 
-BASELINE_PROMPT = """You are a SQLite expert. Write one SQL query that answers the question.
+BASELINE_PROMPT = """### Role
+You are an expert SQLite developer.
 
-Schema:
+### Task
+Given a SQLite database schema, write the SQL statement that correctly answers the question below.
+
+### Database dialect
+SQLite
+
+### Schema
 {schema}
 {hkb}
-Question: {question}
+### Question
+{question}
 
-Return only the SQL statement. No explanation, no markdown fences."""
+### Output format
+Return ONLY the raw SQL statement. No markdown fences. No explanations, comments, or preamble.
+
+### SQL rules
+- Target SQLite syntax (LIMIT, ||, IIF, strftime, ROUND).
+- Only reference tables and columns present in the schema.
+- Include ORDER BY when the question implies ordering.
+- Include GROUP BY when aggregating per group.
+- End the statement with a semicolon.
+
+### Hint
+{hint}
+
+### SQL
+"""
+
+_HINT_QUERY = (
+    "The task is a SELECT (Business-Intelligence) query. "
+    "Produce exactly one SELECT statement."
+)
+_HINT_MGMT = (
+    "The task is a DBA/CRUD task. "
+    "Produce the single DML or DDL statement the question asks for "
+    "(INSERT / UPDATE / DELETE / CREATE / ALTER / DROP)."
+)
+
+
+def _category_hint(category: str) -> str:
+    if category and category.lower() == "management":
+        return _HINT_MGMT
+    return _HINT_QUERY
 
 
 def run_baseline_task(
@@ -30,6 +68,7 @@ def run_baseline_task(
         schema=task["schema"],
         hkb=sql_utils.format_hkb(task.get("hkb", "")),
         question=task["question"],
+        hint=_category_hint(task.get("category", "Query")),
     )
     try:
         chat = client.chat(
