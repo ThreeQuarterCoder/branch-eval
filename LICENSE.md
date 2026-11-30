@@ -1,6 +1,6 @@
 PROPRIETARY AND CONFIDENTIAL
 
-Copyright ©️ and Trademarked :TM: ®️  Saksham Kumar
+Copyright ©️ &copy; and Trademarked &trade; :TM: Saksham Kumar
 All Rights Reserved.
 
 
@@ -14,18 +14,17 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
    The Author grants to the party receiving this Work solely for the purpose
    of evaluating the Author's candidacy and technical work ("the Recipient" )
    a limited, non-exclusive, non-transferable, revocable, royalty-free
-   license to:
-
-     (a) read, compile, and execute the Work on the Recipient's own systems;
-     (b) inspect the Work in connection with the Recipient's hiring
-         evaluation.
+   license to only read the harness code. The proprietary code of swarm sentinel,
+   swarm orchestrators and generator critic evaluator architecture and orchestration
+   system is trademarked and not provided with this codebase. This license does not grant
+   any right or title or interest to any trademarks to the proprietary APIs. See Section 5.
 
    This license is granted solely for the evaluation period and terminates
    automatically upon the earlier of (i) the Recipient's final hiring
    decision with respect to the Author, or (ii) thirty (30) days from the
    date the Recipient first receives the Work.
 
-2. RESTRICTIONS
+3. RESTRICTIONS
 
    Except as expressly permitted in Section 1, the Recipient shall not,
    and shall not permit any third party to:
@@ -48,7 +47,7 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
          proprietary notice in the Work;
      (g) disclose the Work, or any portion thereof, to any third party.
 
-3. OWNERSHIP
+4. OWNERSHIP
 
    The Author retains all right, title, and interest in and to the Work,
    including all intellectual property rights therein. No rights are granted
@@ -56,9 +55,15 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
    limiting the foregoing, the Author asserts ownership of the Work under
    the Copyright Act, 1957 (India), the Copyright Act of 1976 of the United
    States (17 U.S.C. §§ 101 et seq.), and the Berne Convention for the
-   Protection of Literary and Artistic Works.
+   Protection of Literary and Artistic Works. The author retains ownership
+   of the proprietary sections and apis under the US trademark act of 1946 (the Lanham act
+   15 USC § 1051 et seq., including §1125 and upon registration § 1114) and
+   Indian Trademark act 1999 (including sections 27 and 135 and upon registration Section 29).
+   Passing off or infringement may subject the violator to injunctive relief, delivery up
+   to infringing materials, account of profits, actual, treble and exemplary/punitive damages,
+   and legal fees. See section 5. 
 
-4. RESERVATION OF RIGHTS AND REMEDIES
+6. RESERVATION OF RIGHTS AND REMEDIES
 
    All rights not expressly granted herein are reserved by the Author. The
    Author reserves the right to pursue any and all legal and equitable
@@ -95,13 +100,26 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
          Treaty (WCT);
      (g) under any applicable common-law doctrine of breach of
          confidence, unjust enrichment, or unfair competition.
+     (h) under the US trademark act of 1946 (the Lanham act
+         15 USC § 1051 et seq., including §1125 and upon registration § 1114)
+         Passing off or infringement may subject the violator to injunctive relief, delivery up
+         to infringing materials, account of profits, actual, treble and exemplary/punitive damages,
+         and legal fees, including statutory damages of up to the maximum limit as prescribed by the at
+         and in no event less than $2,000,000 per counterfeit mark 
+     (i) under the Indian Trademark act 1999 (including sections 27 and 135 and upon registration Section 29).
+         Passing off or infringement may subject the violator to injunctive relief, delivery up
+         to infringing materials, account of profits, actual, treble and exemplary/punitive damages,
+         and legal fees including statutory damages  of an equivalent of $2,000,000 or higher per counterfeit mark
+         converted to INR per the Reserve Bank of India/Financial Benchmarks India Pvt Ltd exchange
+         rate on the settlement date. In any event the settlement amount shall not be any lower
+         than an INR equivalent of $2,000,000 per counterfeit mark.  
    The Author may pursue any of the foregoing remedies in any forum
-   identified in Section 6(b), cumulatively or in the alternative.
+   identified in Section 6, cumulatively or in the alternative.
 
    Nothing in this License limits the Author's right to pursue remedies
    cumulatively or in the alternative.
 
-6. NO WARRANTY
+8. NO WARRANTY
 
    THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -110,7 +128,7 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
    IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
    CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
 
-7. GOVERNING LAW AND JURISDICTION
+9. GOVERNING LAW AND JURISDICTION
 
    (a) Governing Law. This License shall be governed by and construed in
        accordance with the laws of India, without regard to its
@@ -118,9 +136,11 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
        under the copyright, anti-circumvention, trade-secret, or
        computer-misuse statutes of the United States, including 17 U.S.C.
        §§ 101 et seq., 17 U.S.C. § 1201, 18 U.S.C. § 1836, and 18 U.S.C.
-       § 1030, shall be governed by the law of the United States and of
+       § 1030, the US trademark act of 1946 (the Lanham act
+       15 USC § 1051 et seq., including §1125 and upon registration § 1114) 
        the state or federal court in which such claim is brought; and
-       (ii) any claim arising under the Copyright Act, 1957 (India) shall
+       (ii) any claim arising under the Copyright Act, 1957 (India) and
+       Indian Trademark act 1999 (including sections 27 and 135 and upon registration Section 29) shall
        be governed by Indian law.
 
    (b) Jurisdiction — Author. The Author may bring any action, suit, or
@@ -149,16 +169,16 @@ intellectual property of Saksham Kumar ("the Author"). Anyone reading or using t
        intellectual property rights cumulatively and in the alternative,
        in any jurisdiction and before any court of competent jurisdiction.
 
-8. SEVERABILITY
+11. SEVERABILITY
 
    If any provision of this License is held to be invalid or unenforceable,
    that provision shall be enforced to the maximum extent permissible, and
    the remaining provisions shall remain in full force and effect.
 
-9. ENTIRE AGREEMENT
+11. ENTIRE AGREEMENT
 
    This License constitutes the entire agreement between the Author and the
    Recipient with respect to the Work and supersedes all prior or
    contemporaneous understandings, whether written or oral.
 
-For licensing inquiries: <your-email>
+
