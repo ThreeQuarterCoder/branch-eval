@@ -1,6 +1,6 @@
 # Agent swarm vs single-call baseline on LiveSQLBench Base-Lite SQLite
 
-A one-command evaluation of a license-gated agent swarm against a fully visible single-call baseline on LiveSQLBench Base-Lite SQLite.
+A one-command evaluation of a license-gated agent swarm against a fully visible single-call baseline on LiveSQLBench Base-Lite SQLite. This is submitted for consideration for a Vice President of Model Research and AI at Spynelabs (aka Alphasygnal). 
 
 ## What this repo is
 
@@ -95,3 +95,14 @@ By default (`SWARM_REDACT_TRACES=1`) the model-response content in traces is red
 - `test_cases` accepts `test_sql` or `test` for the verification SELECT; `expected` or `expected_result` for expected rows.
 - `test_cases` predicted SQL is executed first for validation and rolled back before the test SELECT runs (per the spec's sketch).
 - The four wheels are pinned at `0.1.0`.
+
+## Provenance & Evaluation Context
+
+**Date of Original Submission:** 24th of November, 2026
+**Context:** This architecture was originally developed over 10 days as a technical take-home assignment for the **VP of Model Research and AI** role at Alphasygnal/Spynelabs. 
+
+**Outcome:** 
+Despite the research and the architecture solving the core business requirements for the products sage and sygnal, the company attempted to downgrade the role to a "Platform Engineer" while maintaining the VP-level research and product deliverables. When market-rate compensation and title were requested, the candidacy was rejected. 
+
+**IP Protection Note:** 
+During the evaluation process, the proprietary core (`swarm-forge`, `swarm-sentinel`) was delivered as proprietary wheels. Upon rejection, the evaluation license was automatically revoked, and the remote license server keys were invalidated. The company retains no execution rights to the submitted codebase. This repository serves as the public, non-proprietary demonstration of the architecture.  
