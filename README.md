@@ -99,7 +99,9 @@ By default (`SWARM_REDACT_TRACES=1`) the model-response content in traces is red
 ## Provenance & Evaluation Context
 
 **Date of Original Submission:** 24th of November, 2026
+
 **Context:** This architecture was originally developed over 10 days as a technical take-home assignment for the **VP of Model Research and AI** role at Alphasygnal/Spynelabs. 
+
 
 **Outcome:** 
 Despite the research and the architecture solving the core business requirements for the products sage and sygnal, the company attempted to downgrade the role to a "Platform Engineer" while maintaining the VP-level research and product deliverables. When market-rate compensation and title were requested, the candidacy was rejected. 
