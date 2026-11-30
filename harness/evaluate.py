@@ -10,7 +10,7 @@ import time
 import uuid
 
 import config
-from facade.swarm_api import (
+from api.swarm_api import (
     build_forge_config, build_sentinel_config, build_tracer,
     initialize_swarm, run_swarm_task,
 )
